@@ -1,0 +1,1979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Najam Naan Shop · Jehangira, Swabi</title>
+    <meta name="description" content="Al Najam Naan Shop, Jehangira Swabi — fresh tandoori naan, roti, paratha, roghani naan & kebab. Order online, call 03375493708. Budget-friendly.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --bg-1: #0f0b08;
+            --bg-2: #1e1410;
+            --primary: #ff7a3d;
+            --primary-2: #ffb347;
+            --accent: #25D366;
+            --gold: #ffd166;
+            --text: #fff5ea;
+            --muted: #c9b6a5;
+            --glass: rgba(255, 255, 255, 0.06);
+            --glass-border: rgba(255, 255, 255, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: radial-gradient(circle at 20% 10%, #2a1a12 0%, #0f0b08 45%, #050302 100%);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 1.5rem 1rem;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(255, 122, 61, 0.18), transparent 40%),
+                radial-gradient(circle at 15% 80%, rgba(255, 179, 71, 0.12), transparent 45%);
+            pointer-events: none;
+            z-index: 0;
+            animation: floatGlow 12s ease-in-out infinite alternate;
+        }
+
+        @keyframes floatGlow {
+            from { transform: translateY(-10px) scale(1); opacity: 0.85; }
+            to { transform: translateY(10px) scale(1.05); opacity: 1; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1300px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+            border-radius: 2.5rem;
+            padding: 2rem 2rem 3rem;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.08);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-bottom: 1.8rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .brand h1 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            background: linear-gradient(135deg, var(--primary), var(--gold));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-shadow: 0 0 30px rgba(255, 122, 61, 0.25);
+            cursor: pointer;
+        }
+
+        .brand h1 i {
+            color: var(--primary);
+            filter: drop-shadow(0 0 12px rgba(255, 122, 61, 0.6));
+            animation: flicker 2.2s infinite alternate;
+        }
+
+        @keyframes flicker {
+            from { transform: scale(1); opacity: 0.9; }
+            to { transform: scale(1.08); opacity: 1; }
+        }
+
+        .brand .tagline {
+            color: var(--muted);
+            font-size: 0.98rem;
+            margin-top: 0.25rem;
+            padding-left: 1rem;
+            border-left: 3px solid var(--primary);
+        }
+
+        .header-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            align-items: center;
+        }
+
+        .contact-badge {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--glass-border);
+            color: var(--gold);
+            padding: 0.85rem 1.6rem;
+            border-radius: 100px;
+            font-size: 1.35rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+        }
+
+        .contact-badge i { color: var(--primary); }
+
+        .btn-call-direct,
+        .btn-order-direct {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.85rem 1.6rem;
+            border-radius: 100px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-style: preserve-3d;
+        }
+
+        .btn-call-direct {
+            background: linear-gradient(135deg, #1f8b4c, #0d4d29);
+            color: #fff;
+            box-shadow: 0 8px 25px rgba(31, 139, 76, 0.45);
+        }
+
+        .btn-call-direct:hover {
+            transform: translateY(-3px) rotateX(6deg);
+            box-shadow: 0 14px 35px rgba(31, 139, 76, 0.6);
+        }
+
+        .btn-order-direct {
+            background: linear-gradient(135deg, #25D366, #0e7a3a);
+            color: #062d14;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.45);
+        }
+
+        .btn-order-direct:hover {
+            transform: translateY(-3px) rotateX(6deg);
+            box-shadow: 0 14px 35px rgba(37, 211, 102, 0.6);
+        }
+
+        .location-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            background: linear-gradient(135deg, rgba(255,122,61,0.18), rgba(255,179,71,0.08));
+            border: 1px solid rgba(255,122,61,0.35);
+            border-radius: 1.8rem;
+            padding: 1.2rem 1.6rem;
+            margin-bottom: 2.2rem;
+            box-shadow: 0 10px 30px rgba(255,122,61,0.12);
+        }
+
+        .location-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .location-info i {
+            color: var(--primary);
+            font-size: 1.7rem;
+            filter: drop-shadow(0 0 10px rgba(255,122,61,0.6));
+        }
+
+        .location-info small {
+            display: block;
+            font-weight: 400;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .btn-directions {
+            background: linear-gradient(135deg, var(--primary), var(--primary-2));
+            color: #1a0f08;
+            padding: 0.75rem 1.4rem;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 8px 22px rgba(255,122,61,0.45);
+            transition: 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .btn-directions:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 14px 32px rgba(255,122,61,0.65);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.8rem;
+            margin: 1rem 0 3rem;
+            perspective: 1200px;
+        }
+
+        .card {
+            position: relative;
+            background: linear-gradient(160deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+            border: 1px solid var(--glass-border);
+            border-radius: 2rem;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding-bottom: 1.6rem;
+            transition: 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-style: preserve-3d;
+            will-change: transform;
+            box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+        }
+
+        .card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 0%, rgba(255,255,255,0.18), transparent 45%);
+            pointer-events: none;
+            opacity: 0.6;
+            transition: opacity 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) rotateX(4deg) rotateY(-3deg);
+            border-color: rgba(255,122,61,0.55);
+            box-shadow: 0 35px 70px rgba(0,0,0,0.6), 0 0 45px rgba(255,122,61,0.18);
+        }
+
+        .card:hover::after { opacity: 1; }
+
+        .card-image {
+            position: relative;
+            height: 185px;
+            overflow: hidden;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+            display: block;
+        }
+
+        .card:hover .card-image img {
+            transform: scale(1.12) rotate(1deg);
+        }
+
+        .card-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(10,6,4,0.85) 0%, transparent 55%);
+        }
+
+        .card-tag {
+            position: absolute;
+            top: 0.9rem;
+            right: 0.9rem;
+            background: linear-gradient(135deg, var(--primary), var(--primary-2));
+            color: #1a0f08;
+            font-size: 0.72rem;
+            font-weight: 800;
+            padding: 0.35rem 0.75rem;
+            border-radius: 50px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            z-index: 3;
+            box-shadow: 0 6px 18px rgba(255,122,61,0.5);
+        }
+
+        .card-icon {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 1rem;
+            color: var(--primary);
+            filter: drop-shadow(0 0 10px rgba(255,122,61,0.5));
+        }
+
+        .card h3 {
+            text-align: center;
+            font-size: 1.45rem;
+            font-weight: 800;
+            margin: 0.2rem 1rem 0.4rem;
+            color: #fff;
+        }
+
+        .desc {
+            text-align: center;
+            padding: 0 1.2rem;
+            color: var(--muted);
+            font-size: 0.92rem;
+            min-height: 3rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .price {
+            text-align: center;
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 0.9rem;
+            text-shadow: 0 0 22px rgba(255,209,102,0.35);
+        }
+
+        .price small {
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: var(--muted);
+        }
+
+        .btn-add {
+            margin: 0 1.2rem;
+            padding: 0.85rem;
+            border-radius: 1.5rem;
+            border: 1px solid rgba(255,122,61,0.4);
+            background: rgba(255,122,61,0.12);
+            color: #ffd9b8;
+            font-weight: 800;
+            font-size: 0.98rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: 0.25s;
+        }
+
+        .btn-add i { color: var(--primary); }
+
+        .btn-add:hover {
+            background: linear-gradient(135deg, var(--primary), var(--primary-2));
+            color: #1a0f08;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255,122,61,0.5);
+        }
+
+        .btn-add:hover i { color: #1a0f08; }
+
+        .order-panel {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 2rem;
+            border-radius: 2rem;
+            background: linear-gradient(145deg, rgba(255,255,255,0.07), rgba(255,255,255,0.02));
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+            backdrop-filter: blur(15px);
+        }
+
+        .cart-section { flex: 2; min-width: 280px; }
+
+        .cart-section h2 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .cart-section h2 i { color: var(--primary); }
+
+        .cart-items {
+            background: rgba(0,0,0,0.25);
+            border: 1px solid var(--glass-border);
+            border-radius: 1.5rem;
+            padding: 1rem;
+            max-height: 330px;
+            overflow-y: auto;
+            margin-bottom: 1.4rem;
+        }
+
+        .empty-cart {
+            text-align: center;
+            color: var(--muted);
+            padding: 2rem 1rem;
+            font-style: italic;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .empty-cart i { font-size: 2.4rem; color: var(--primary); opacity: 0.55; }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.8rem 0.5rem;
+            border-bottom: 1px dashed rgba(255,255,255,0.12);
+        }
+
+        .cart-item:last-child { border-bottom: none; }
+
+        .cart-item-name { font-weight: 700; color: #fff; font-size: 1.02rem; }
+
+        .cart-item-price { font-size: 0.85rem; color: var(--muted); }
+
+        .cart-item-qty {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .qty-btn {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,122,61,0.5);
+            background: rgba(255,122,61,0.15);
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 1.05rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.15s;
+        }
+
+        .qty-btn:hover { background: var(--primary); color: #1a0f08; }
+
+        .cart-item-qty span { min-width: 22px; text-align: center; font-weight: 700; color: #fff; }
+
+        .item-subtotal { font-weight: 800; color: var(--gold); min-width: 70px; text-align: right; }
+
+        .discount-row {
+            display: none;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(31, 139, 76, 0.18);
+            border: 1px dashed rgba(37, 211, 102, 0.6);
+            padding: 0.7rem 1.2rem;
+            border-radius: 1.2rem;
+            color: #aef5c9;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+        }
+
+        .discount-row.show { display: flex; }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(255,122,61,0.15), rgba(255,179,71,0.05));
+            border: 1px solid rgba(255,122,61,0.35);
+            padding: 1.1rem 1.4rem;
+            border-radius: 1.5rem;
+            font-weight: 800;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .cart-total span:last-child { color: var(--gold); font-size: 1.7rem; }
+
+        .order-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .btn-clear,
+        .btn-order,
+        .btn-order-whatsapp {
+            padding: 0.85rem 1.5rem;
+            border-radius: 1.5rem;
+            font-weight: 800;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            transition: 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+            flex: 1;
+        }
+
+        .btn-clear {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid var(--glass-border);
+            color: var(--muted);
+        }
+
+        .btn-clear:hover { background: rgba(255,255,255,0.12); color: #fff; }
+
+        .btn-order {
+            background: linear-gradient(135deg, var(--primary), #c14a1d);
+            color: #fff;
+            box-shadow: 0 8px 25px rgba(255,122,61,0.45);
+        }
+
+        .btn-order:hover {
+            transform: translateY(-3px) rotateX(5deg);
+            box-shadow: 0 14px 35px rgba(255,122,61,0.65);
+        }
+
+        .btn-order-whatsapp {
+            background: linear-gradient(135deg, #25D366, #0e7a3a);
+            color: #062d14;
+            box-shadow: 0 8px 25px rgba(37,211,102,0.4);
+        }
+
+        .btn-order-whatsapp:hover {
+            transform: translateY(-3px) rotateX(5deg);
+            box-shadow: 0 14px 35px rgba(37,211,102,0.6);
+        }
+
+        .contact-info-box {
+            flex: 1;
+            min-width: 240px;
+            background: linear-gradient(160deg, rgba(255,122,61,0.18), rgba(0,0,0,0.4));
+            border: 1px solid rgba(255,122,61,0.35);
+            border-radius: 2rem;
+            padding: 2rem 1.6rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+        }
+
+        .contact-info-box h3 {
+            font-size: 1.4rem;
+            color: var(--gold);
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-info-box .big-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: 1px;
+            margin: 0.6rem 0 0.9rem;
+            text-shadow: 0 0 25px rgba(255,209,102,0.4);
+        }
+
+        .contact-info-box p {
+            font-size: 0.93rem;
+            color: var(--muted);
+            margin-top: 0.7rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-info-box i { color: var(--primary); width: 1.4rem; }
+
+        .contact-info-box .btn-call-direct,
+        .contact-info-box .btn-order-direct {
+            width: 100%;
+            justify-content: center;
+            margin-top: 0.8rem;
+            font-size: 1rem;
+            padding: 0.8rem 1rem;
+        }
+
+        .bulk-section,
+        .map-section,
+        .quiz-section,
+        .review-section {
+            margin-top: 2.5rem;
+            padding: 2rem 1.8rem;
+            border-radius: 2rem;
+            background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 18px 45px rgba(0,0,0,0.4);
+            backdrop-filter: blur(12px);
+        }
+
+        .bulk-section { border-color: rgba(255,179,71,0.4); }
+
+        .bulk-section h2,
+        .map-section h2,
+        .quiz-section h2,
+        .review-section h2 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .bulk-section h2 { color: var(--gold); }
+        .bulk-section h2 i { color: var(--primary); }
+
+        .bulk-subtitle,
+        .quiz-subtitle {
+            color: var(--muted);
+            font-style: italic;
+            margin-bottom: 1.3rem;
+        }
+
+        .bulk-form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 1rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .bulk-field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .bulk-field label {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .bulk-field input,
+        .bulk-field select,
+        .bulk-field textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border-radius: 1rem;
+            border: 1px solid var(--glass-border);
+            background: rgba(0,0,0,0.3);
+            font-size: 1rem;
+            color: #fff;
+            font-family: inherit;
+            outline: none;
+            transition: 0.2s;
+        }
+
+        .bulk-field input::placeholder,
+        .bulk-field textarea::placeholder {
+            color: rgba(255,255,255,0.35);
+        }
+
+        .bulk-field input:focus,
+        .bulk-field select:focus,
+        .bulk-field textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(255,122,61,0.25);
+        }
+
+        .bulk-field textarea { min-height: 80px; resize: vertical; }
+
+        .bulk-estimate {
+            background: rgba(31,139,76,0.2);
+            border: 1px dashed rgba(37,211,102,0.6);
+            color: #b6ffd0;
+            font-weight: 800;
+            padding: 0.8rem 1.2rem;
+            border-radius: 1.2rem;
+            margin: 0.8rem 0 1.2rem;
+            font-size: 1.08rem;
+        }
+
+        .btn-bulk-whatsapp {
+            background: linear-gradient(135deg, #25D366, #0e7a3a);
+            border: none;
+            padding: 0.9rem 1.8rem;
+            border-radius: 1.5rem;
+            font-weight: 800;
+            color: #062d14;
+            font-size: 1rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            box-shadow: 0 8px 25px rgba(37,211,102,0.45);
+            transition: 0.25s;
+        }
+
+        .btn-bulk-whatsapp:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 35px rgba(37,211,102,0.65);
+        }
+
+        .quiz-section {
+            background: linear-gradient(145deg, rgba(255,122,61,0.15), rgba(255,179,71,0.05));
+            border-color: rgba(255,122,61,0.4);
+        }
+
+        .quiz-section h2 { color: var(--gold); }
+        .quiz-section h2 i { color: var(--primary); }
+
+        .quiz-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #1f8b4c, #0d4d29);
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.82rem;
+            padding: 0.35rem 0.9rem;
+            border-radius: 50px;
+            margin-bottom: 0.9rem;
+            box-shadow: 0 6px 18px rgba(31,139,76,0.45);
+        }
+
+        .quiz-question {
+            background: rgba(0,0,0,0.3);
+            border: 1px solid var(--glass-border);
+            border-radius: 1.4rem;
+            padding: 1.2rem 1.3rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .quiz-question p.q-text {
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            display: flex;
+            gap: 0.5rem;
+            color: #fff;
+        }
+
+        .quiz-question p.q-text i { color: var(--primary); }
+
+        .quiz-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .quiz-option {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid var(--glass-border);
+            border-radius: 100px;
+            padding: 0.55rem 1.1rem;
+            font-weight: 600;
+            font-size: 0.93rem;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #f3e7dc;
+        }
+
+        .quiz-option:hover { border-color: var(--primary); background: rgba(255,122,61,0.18); }
+        .quiz-option.selected { background: linear-gradient(135deg, var(--primary), var(--primary-2)); color: #1a0f08; border-color: transparent; }
+        .quiz-option.correct { background: linear-gradient(135deg, #1f8b4c, #0d4d29); color: #fff; border-color: transparent; }
+        .quiz-option.wrong { background: linear-gradient(135deg, #c0392b, #7b241c); color: #fff; border-color: transparent; }
+        .quiz-option.disabled { pointer-events: none; opacity: 0.85; }
+
+        .btn-quiz-submit {
+            background: linear-gradient(135deg, var(--primary), #c14a1d);
+            color: #fff;
+            border: none;
+            padding: 0.9rem 2rem;
+            border-radius: 1.5rem;
+            font-weight: 800;
+            font-size: 1rem;
+            cursor: pointer;
+            display: inline-flex;
+            gap: 0.6rem;
+            align-items: center;
+            box-shadow: 0 8px 25px rgba(255,122,61,0.45);
+            margin-right: 0.7rem;
+            transition: 0.25s;
+        }
+
+        .btn-quiz-submit:hover { transform: translateY(-3px); box-shadow: 0 14px 35px rgba(255,122,61,0.65); }
+
+        .btn-quiz-reset {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid var(--glass-border);
+            color: var(--muted);
+            padding: 0.9rem 1.5rem;
+            border-radius: 1.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .btn-quiz-reset:hover { background: rgba(255,255,255,0.12); color: #fff; }
+
+        .quiz-result {
+            margin-top: 1rem;
+            padding: 1rem 1.3rem;
+            border-radius: 1.2rem;
+            font-weight: 700;
+            display: none;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .quiz-result.show { display: flex; }
+        .quiz-result.success { background: rgba(31,139,76,0.22); border: 1px solid #1f8b4c; color: #b6ffd0; }
+        .quiz-result.fail { background: rgba(192,57,43,0.22); border: 1px solid #c0392b; color: #ffc9c4; }
+
+        .discount-code-box {
+            display: inline-flex;
+            background: #1f8b4c;
+            color: #fff;
+            padding: 0.3rem 0.8rem;
+            border-radius: 8px;
+            font-family: monospace;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-left: 0.4rem;
+        }
+
+        .map-section h2 { color: var(--gold); }
+        .map-section h2 i { color: var(--primary); }
+
+        .map-wrapper {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            height: 340px;
+            margin-top: 0.8rem;
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+            filter: brightness(0.92) contrast(1.05);
+        }
+
+        .map-footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .map-address {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 700;
+            color: #f3e7dc;
+        }
+
+        .map-address i { color: var(--primary); }
+
+        .review-section h2 { color: var(--gold); }
+        .review-section h2 i { color: var(--primary); }
+
+        .review-summary {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin: 0.8rem 0 1.6rem;
+            padding-bottom: 1.1rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .avg-rating-box { display: flex; align-items: center; gap: 0.8rem; }
+
+        .avg-rating-num { font-size: 2.4rem; font-weight: 800; color: var(--gold); line-height: 1; }
+
+        .avg-stars .stars-row { color: #ffb800; font-size: 1.15rem; letter-spacing: 2px; }
+
+        .avg-stars small { font-size: 0.8rem; color: var(--muted); }
+
+        .review-form {
+            background: rgba(0,0,0,0.28);
+            border: 1px solid var(--glass-border);
+            border-radius: 1.4rem;
+            padding: 1.4rem;
+            margin-bottom: 1.6rem;
+        }
+
+        .review-form h3 {
+            color: var(--gold);
+            margin-bottom: 0.7rem;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            font-size: 1.15rem;
+        }
+
+        .star-input {
+            display: flex;
+            gap: 0.25rem;
+            font-size: 2rem;
+            color: rgba(255,255,255,0.25);
+            margin-bottom: 0.9rem;
+        }
+
+        .star-input i { cursor: pointer; transition: 0.15s; }
+
+        .star-input i:hover,
+        .star-input i.active {
+            color: #ffb800;
+            transform: scale(1.15);
+            filter: drop-shadow(0 0 10px rgba(255,184,0,0.6));
+        }
+
+        .review-form input[type="text"],
+        .review-form textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border-radius: 1rem;
+            border: 1px solid var(--glass-border);
+            background: rgba(0,0,0,0.3);
+            font-size: 1rem;
+            color: #fff;
+            font-family: inherit;
+            outline: none;
+            margin-bottom: 0.8rem;
+            transition: 0.2s;
+        }
+
+        .review-form input:focus,
+        .review-form textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(255,122,61,0.2);
+        }
+
+        .review-form textarea { min-height: 85px; resize: vertical; }
+
+        .btn-submit-review {
+            background: linear-gradient(135deg, var(--primary), #c14a1d);
+            color: #fff;
+            border: none;
+            padding: 0.9rem 1.8rem;
+            border-radius: 1.5rem;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            gap: 0.6rem;
+            align-items: center;
+            box-shadow: 0 8px 25px rgba(255,122,61,0.45);
+            transition: 0.25s;
+        }
+
+        .btn-submit-review:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 35px rgba(255,122,61,0.65);
+        }
+
+        .reviews-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .review-card {
+            background: rgba(0,0,0,0.28);
+            border: 1px solid var(--glass-border);
+            border-radius: 1.2rem;
+            padding: 1.1rem 1.2rem;
+        }
+
+        .rev-header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .rev-name {
+            font-weight: 800;
+            color: #fff;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .rev-name i { color: var(--primary); }
+
+        .rev-stars { color: #ffb800; letter-spacing: 1px; }
+
+        .rev-text { color: #e9dccd; font-size: 0.95rem; }
+
+        .rev-date { color: var(--muted); font-size: 0.74rem; margin-top: 0.4rem; }
+
+        .no-reviews { text-align: center; color: var(--muted); font-style: italic; padding: 1.4rem; }
+
+        .footer-note {
+            margin-top: 2.5rem;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.88rem;
+            border-top: 1px solid var(--glass-border);
+            padding-top: 1.6rem;
+        }
+
+        .footer-note i { color: var(--primary); }
+
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) scale(0.9);
+            background: rgba(15, 11, 8, 0.96);
+            border: 1px solid rgba(255,122,61,0.5);
+            color: #fff;
+            padding: 0.9rem 1.8rem;
+            border-radius: 60px;
+            font-weight: 700;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.25s;
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .toast.show { opacity: 1; visibility: visible; transform: translateX(-50%) scale(1); }
+        .toast i { color: var(--primary); }
+
+        @media (max-width: 700px) {
+            .container { padding: 1.3rem 1rem 2.2rem; border-radius: 1.8rem; }
+            .header { flex-direction: column; align-items: stretch; }
+            .header-actions { flex-direction: column; }
+            .contact-badge, .btn-call-direct, .btn-order-direct {
+                justify-content: center;
+                font-size: 1.05rem;
+                padding: 0.8rem 1.2rem;
+            }
+            .order-panel { flex-direction: column; }
+            .location-bar { flex-direction: column; text-align: center; }
+            .location-info { justify-content: center; }
+            .btn-directions { justify-content: center; }
+            .quiz-options { flex-direction: column; }
+            .quiz-option { justify-content: center; }
+            .map-wrapper { height: 260px; }
+            .card:hover { transform: translateY(-5px); }
+        }
+
+        .cart-items::-webkit-scrollbar { width: 6px; }
+        .cart-items::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 10px; }
+        .cart-items::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 10px; }
+
+        /* ============ ADMIN PANEL ============ */
+        #adminOverlay input::placeholder { color: rgba(255,255,255,0.4); }
+        #adminOverlay input:focus { outline:none; border-color:#ffd166 !important; }
+
+        .admin-item {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:#2e241e;
+            padding:12px 15px;
+            border-radius:12px;
+            margin-bottom:10px;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+
+        .admin-item strong { color:#ffd166; }
+
+        .admin-btn {
+            background:#c0392b;
+            color:#fff;
+            border:none;
+            padding:6px 12px;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:bold;
+            margin-left:8px;
+        }
+
+        .admin-edit-btn {
+            background:#2980b9;
+            color:#fff;
+            border:none;
+            padding:6px 12px;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:bold;
+            margin-left:8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="brand">
+                <h1 id="adminTrigger">
+                    <i class="fas fa-fire"></i> Al Najam Naan Shop
+                </h1>
+                <div class="tagline">Fresh clay‑oven breads & tandoori varieties — Jehangira, Swabi</div>
+            </div>
+            <div class="header-actions">
+                <div class="contact-badge">
+                    <i class="fas fa-phone-alt"></i> 03375493708
+                </div>
+                <a href="tel:+923375493708" class="btn-call-direct">
+                    <i class="fas fa-phone-volume"></i> Call Now
+                </a>
+                <a href="#" id="directOrderBtn" class="btn-order-direct" onclick="directOrderWhatsApp(); return false;">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </a>
+            </div>
+        </div>
+
+        <!-- GPS BAR -->
+        <div class="location-bar">
+            <div class="location-info">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    Al Najam Naan Shop, Main Bazaar
+                    <small>Jehangira, Swabi, Khyber Pakhtunkhwa</small>
+                </div>
+            </div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Jehangira,+Swabi,+Khyber+Pakhtunkhwa,+Pakistan"
+               target="_blank" rel="noopener" class="btn-directions">
+                <i class="fas fa-location-arrow"></i> Get Directions
+            </a>
+        </div>
+
+        <!-- MENU -->
+        <div class="menu-grid" id="menuGrid">
+            <div class="card" data-id="1" data-name="Tandoori Naan" data-price="30">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=600&q=80" alt="Tandoori Naan">
+                    <span class="card-tag">Fresh</span>
+                </div>
+                <div class="card-icon"><i class="fas fa-bread-slice"></i></div>
+                <h3>Tandoori Naan</h3>
+                <div class="desc">Soft, pillowy naan baked in clay tandoor, brushed with butter.</div>
+                <div class="price">₨ 30 <small>each</small></div>
+                <button class="btn-add" onclick="addToCart(1)"><i class="fas fa-plus-circle"></i> Add to order</button>
+            </div>
+
+            <div class="card" data-id="2" data-name="Cheese Naan" data-price="140">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1618449840665-9ed506d73a34?auto=format&fit=crop&w=600&q=80" alt="Cheese Naan">
+                    <span class="card-tag">Cheesy</span>
+                </div>
+                <div class="card-icon"><i class="fas fa-cheese"></i></div>
+                <h3>Cheese Naan</h3>
+                <div class="desc">Stuffed with melting mozzarella & cheddar, irresistible.</div>
+                <div class="price">₨ 140 <small>each</small></div>
+                <button class="btn-add" onclick="addToCart(2)"><i class="fas fa-plus-circle"></i> Add to order</button>
+            </div>
+
+            <div class="card" data-id="3" data-name="Tandoori Roti" data-price="30">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1617692855027-33b14f061079?auto=format&fit=crop&w=600&q=80" alt="Tandoori Roti">
+                    <span class="card-tag">Smoky</span>
+                </div>
+                <div class="card-icon"><i class="fas fa-circle"></i></div>
+                <h3>Tandoori Roti</h3>
+                <div class="desc">Whole wheat flatbread, smoky and light, perfect with curry.</div>
+                <div class="price">₨ 30 <small>each</small></div>
+                <button class="btn-add" onclick="addToCart(3)"><i class="fas fa-plus-circle"></i> Add to order</button>
+            </div>
+
+            <div class="card" data-id="4" data-name="Seekh Kebab" data-price="280">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80" alt="Seekh Kebab">
+                    <span class="card-tag">Grilled</span>
+                </div>
+                <div class="card-icon"><i class="fas fa-skewer"></i></div>
+                <h3>Seekh Kebab</h3>
+                <div class="desc">Minced meat skewers with fresh herbs, grilled in tandoor.</div>
+                <div class="price">₨ 280 <small>4 pcs</small></div>
+                <button class="btn-add" onclick="addToCart(4)"><i class="fas fa-plus-circle"></i> Add to order</button>
+            </div>
+
+            <div class="card" data-id="5" data-name="Paneer Tikka" data-price="290">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80" alt="Paneer Tikka">
+                    <span class="card-tag">Veg</span>
+                </div>
+                <div class="card-icon"><i class="fas fa-cubes"></i></div>
+                <h3>Paneer Tikka</h3>
+                <div class="desc">Cottage cheese cubes marinated in spiced yogurt, grilled.</div>
+                <div class="price">₨ 290 <small>6 pcs</small></div>
+                <button class="btn-add" onclick="addToCart(5)"><i class="fas fa-plus-circle"></i> Add to order</button>
+            </div>
+
+            <div class="card" data-id="6" data-name="Paratha" data-price="50">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80" alt="Paratha">
+                    <span class="card-tag">Flaky</span>
+                </div>
+                <div class="card-icon"><i class="fas fa-layer-group"></i></div>
+                <h3>Paratha</h3>
+                <div class="desc">Flaky, layered whole wheat paratha cooked on the tandoor.</div>
+                <div class="price">₨ 50 <small>each</small></div>
+                <button class="btn-add" onclick="addToCart(6)"><i class="fas fa-plus-circle"></i> Add to order</button>
+            </div>
+
+            <div class="card" data-id="7" data-name="Roghani Naan" data-price="100">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80" alt="Roghani Naan">
+                    <span class="card-tag">Rich</span>
+                </div>
+                <div class="card-icon"><i class="fas fa-star"></i></div>
+                <h3>Roghani Naan</h3>
+                <div class="desc">Rich naan with a touch of ghee, sesame seeds & a soft, fluffy crumb.</div>
+                <div class="price">₨ 100 <small>each</small></div>
+                <button class="btn-add" onclick="addToCart(7)"><i class="fas fa-plus-circle"></i> Add to order</button>
+            </div>
+        </div>
+
+        <!-- ORDER PANEL -->
+        <div class="order-panel">
+            <div class="cart-section">
+                <h2><i class="fas fa-shopping-bag"></i> Your order</h2>
+                <div class="cart-items" id="cartItemsContainer"></div>
+
+                <div class="discount-row" id="discountRow">
+                    <span><i class="fas fa-tag"></i> 5% quiz discount</span>
+                    <span id="discountAmount">− ₨ 0</span>
+                </div>
+
+                <div class="cart-total">
+                    <span>Total</span>
+                    <span id="cartTotalAmount">₨ 0</span>
+                </div>
+
+                <div class="order-actions">
+                    <button class="btn-clear" onclick="clearCart()"><i class="fas fa-trash-alt"></i> Clear</button>
+                    <button class="btn-order" onclick="placeOrder()"><i class="fas fa-check-circle"></i> Place order</button>
+                    <button class="btn-order-whatsapp" onclick="directOrderWhatsApp()"><i class="fab fa-whatsapp"></i> WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="contact-info-box">
+                <h3><i class="fas fa-phone-volume"></i> Call to order</h3>
+                <div class="big-number">03375493708</div>
+                <a href="tel:+923375493708" class="btn-call-direct">
+                    <i class="fas fa-phone-alt"></i> Call Now
+                </a>
+                <a href="#" class="btn-order-direct" onclick="directOrderWhatsApp(); return false;">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </a>
+                <p><i class="fas fa-clock"></i> Open daily: 11:00 am – 11:30 pm</p>
+                <p><i class="fas fa-map-pin"></i> Main Bazaar, Jehangira, Swabi</p>
+                <p><i class="fas fa-motorcycle"></i> Delivery available (30–45 min)</p>
+            </div>
+        </div>
+
+        <!-- BULK ORDER -->
+        <div class="bulk-section">
+            <h2><i class="fas fa-boxes"></i> Bulk Order</h2>
+            <p class="bulk-subtitle">Ordering for a wedding, event, shop or family function? Send your bulk order on WhatsApp.</p>
+
+            <div class="bulk-form-grid">
+                <div class="bulk-field">
+                    <label>Your name</label>
+                    <input type="text" id="bulkName" placeholder="e.g. Maoon">
+                </div>
+                <div class="bulk-field">
+                    <label>Phone number</label>
+                    <input type="text" id="bulkPhone" placeholder="e.g. 03375493708">
+                </div>
+                <div class="bulk-field">
+                    <label>Item</label>
+                    <select id="bulkItem" onchange="updateBulkEstimate()">
+                        <option value="Tandoori Naan">Tandoori Naan — ₨ 30</option>
+                        <option value="Cheese Naan">Cheese Naan — ₨ 140</option>
+                        <option value="Tandoori Roti">Tandoori Roti — ₨ 30</option>
+                        <option value="Seekh Kebab">Seekh Kebab — ₨ 280</option>
+                        <option value="Paneer Tikka">Paneer Tikka — ₨ 290</option>
+                        <option value="Paratha">Paratha — ₨ 50</option>
+                        <option value="Roghani Naan">Roghani Naan — ₨ 100</option>
+                    </select>
+                </div>
+                <div class="bulk-field">
+                    <label>Quantity</label>
+                    <input type="number" id="bulkQty" min="1" value="20" oninput="updateBulkEstimate()">
+                </div>
+                <div class="bulk-field">
+                    <label>Delivery or pickup</label>
+                    <select id="bulkType">
+                        <option value="Pickup">Pickup</option>
+                        <option value="Delivery">Delivery</option>
+                    </select>
+                </div>
+                <div class="bulk-field">
+                    <label>Date / time needed</label>
+                    <input type="text" id="bulkDate" placeholder="e.g. Friday 6:00 pm">
+                </div>
+            </div>
+
+            <div class="bulk-field">
+                <label>Notes</label>
+                <textarea id="bulkNotes" placeholder="Any special instructions..."></textarea>
+            </div>
+
+            <div class="bulk-estimate" id="bulkEstimate">Estimated total: ₨ 600</div>
+
+            <button class="btn-bulk-whatsapp" onclick="sendBulkOrderWhatsApp()">
+                <i class="fab fa-whatsapp"></i> Send Bulk Order on WhatsApp
+            </button>
+        </div>
+
+        <!-- QUIZ -->
+        <div class="quiz-section">
+            <span class="quiz-badge"><i class="fas fa-gift"></i> Special Offer</span>
+            <h2><i class="fas fa-brain"></i> Tandoori Quiz — Get 5% Off!</h2>
+            <div class="quiz-subtitle">Answer all 3 questions correctly and unlock a <strong>5% discount</strong> on your order.</div>
+
+            <div class="quiz-question" data-q="0">
+                <p class="q-text"><i class="fas fa-question-circle"></i> 1. What is traditionally used to bake tandoori naan?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-opt="a" onclick="selectOption(0, 'a', this)">Electric oven</div>
+                    <div class="quiz-option" data-opt="b" onclick="selectOption(0, 'b', this)">Clay tandoor</div>
+                    <div class="quiz-option" data-opt="c" onclick="selectOption(0, 'c', this)">Microwave</div>
+                </div>
+            </div>
+
+            <div class="quiz-question" data-q="1">
+                <p class="q-text"><i class="fas fa-question-circle"></i> 2. Which ingredient gives Roghani Naan its rich flavour?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-opt="a" onclick="selectOption(1, 'a', this)">Ghee & sesame seeds</div>
+                    <div class="quiz-option" data-opt="b" onclick="selectOption(1, 'b', this)">Chocolate</div>
+                    <div class="quiz-option" data-opt="c" onclick="selectOption(1, 'c', this)">Tomato ketchup</div>
+                </div>
+            </div>
+
+            <div class="quiz-question" data-q="2">
+                <p class="q-text"><i class="fas fa-question-circle"></i> 3. Tandoori Roti is mainly made from which flour?</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-opt="a" onclick="selectOption(2, 'a', this)">Rice flour</div>
+                    <div class="quiz-option" data-opt="b" onclick="selectOption(2, 'b', this)">Whole wheat flour</div>
+                    <div class="quiz-option" data-opt="c" onclick="selectOption(2, 'c', this)">Corn flour</div>
+                </div>
+            </div>
+
+            <div style="margin-top: 1.1rem;">
+                <button class="btn-quiz-submit" onclick="checkQuiz()">
+                    <i class="fas fa-check-circle"></i> Check Answers & Unlock 5%
+                </button>
+                <button class="btn-quiz-reset" onclick="resetQuiz()">
+                    <i class="fas fa-redo-alt"></i> Reset Quiz
+                </button>
+            </div>
+
+            <div class="quiz-result" id="quizResult"></div>
+        </div>
+
+        <!-- MAP -->
+        <div class="map-section">
+            <h2><i class="fas fa-map-marked-alt"></i> Find us in Jehangira, Swabi</h2>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps?q=Jehangira,+Swabi,+Khyber+Pakhtunkhwa,+Pakistan&output=embed"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="map-footer">
+                <div class="map-address">
+                    <i class="fas fa-map-pin"></i>
+                    Al Najam Naan Shop, Main Bazaar, Jehangira, Swabi, KP
+                </div>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Jehangira,+Swabi,+Khyber+Pakhtunkhwa,+Pakistan"
+                   target="_blank" rel="noopener" class="btn-directions">
+                    <i class="fas fa-location-arrow"></i> Get Directions
+                </a>
+            </div>
+        </div>
+
+        <!-- REVIEWS -->
+        <div class="review-section">
+            <h2><i class="fas fa-star"></i> Customer Reviews</h2>
+
+            <div class="review-summary">
+                <div class="avg-rating-box">
+                    <div class="avg-rating-num" id="avgRatingNum">0.0</div>
+                    <div class="avg-stars">
+                        <div class="stars-row" id="avgStarsRow">☆☆☆☆☆</div>
+                        <small id="reviewCountText">0 reviews</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-form">
+                <h3><i class="fas fa-pen"></i> Write a review</h3>
+                <div class="star-input" id="starInput">
+                    <i class="fas fa-star" data-star="1"></i>
+                    <i class="fas fa-star" data-star="2"></i>
+                    <i class="fas fa-star" data-star="3"></i>
+                    <i class="fas fa-star" data-star="4"></i>
+                    <i class="fas fa-star" data-star="5"></i>
+                </div>
+                <input type="text" id="reviewName" placeholder="Your name (optional)" maxlength="40">
+                <textarea id="reviewText" placeholder="Share your experience..." maxlength="400"></textarea>
+                <button class="btn-submit-review" onclick="submitReview()">
+                    <i class="fas fa-paper-plane"></i> Submit Review
+                </button>
+            </div>
+
+            <div class="reviews-list" id="reviewsList"></div>
+        </div>
+
+        <div class="footer-note">
+            <i class="fas fa-fire"></i> Al Najam Naan Shop · Jehangira, Swabi · 03375493708 <i class="fas fa-fire"></i>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i> <span id="toastMessage">Added to cart</span>
+    </div>
+
+    <!-- ============ ADMIN PANEL ============ -->
+    <div id="adminOverlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.85); z-index:9999; overflow-y:auto; padding:20px;">
+        <div style="max-width:900px; margin:0 auto; background:#1a0f08; color:#fff5ea; border-radius:20px; padding:25px; border:2px solid #ff7a3d;">
+
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+                <h2 style="color:#ffd166; margin:0;">🔐 Admin Panel</h2>
+                <button onclick="closeAdmin()" style="background:#c0392b; color:#fff; border:none; padding:8px 16px; border-radius:10px; font-weight:bold; cursor:pointer;">✕ Close</button>
+            </div>
+
+            <div style="display:flex; gap:10px; margin-bottom:20px; flex-wrap:wrap;">
+                <button onclick="showTab('menu')" id="tabMenu" style="padding:10px 18px; border-radius:10px; border:none; background:#ff7a3d; color:#1a0f08; font-weight:bold; cursor:pointer;">📋 Menu</button>
+                <button onclick="showTab('orders')" id="tabOrders" style="padding:10px 18px; border-radius:10px; border:none; background:#2e241e; color:#fff; font-weight:bold; cursor:pointer;">📦 Orders</button>
+                <button onclick="showTab('add')" id="tabAdd" style="padding:10px 18px; border-radius:10px; border:none; background:#2e241e; color:#fff; font-weight:bold; cursor:pointer;">➕ Add Item</button>
+            </div>
+
+            <div id="panelMenu">
+                <h3 style="color:#ffd166;">Current Menu Items</h3>
+                <div id="adminMenuList" style="margin-top:15px;"></div>
+            </div>
+
+            <div id="panelOrders" style="display:none;">
+                <h3 style="color:#ffd166;">Customer Orders</h3>
+                <div id="adminOrdersList" style="margin-top:15px;"></div>
+            </div>
+
+            <div id="panelAdd" style="display:none;">
+                <h3 style="color:#ffd166;">Add New Item</h3>
+                <div style="margin-top:15px;">
+                    <input type="text" id="newItemName" placeholder="Item name (e.g. Chicken Naan)" style="width:100%; padding:12px; border-radius:10px; border:1px solid #ff7a3d; background:#0f0b08; color:#fff; margin-bottom:10px; font-size:15px;">
+                    <input type="number" id="newItemPrice" placeholder="Price (₨)" style="width:100%; padding:12px; border-radius:10px; border:1px solid #ff7a3d; background:#0f0b08; color:#fff; margin-bottom:10px; font-size:15px;">
+                    <input type="text" id="newItemDesc" placeholder="Description (e.g. Soft naan with butter)" style="width:100%; padding:12px; border-radius:10px; border:1px solid #ff7a3d; background:#0f0b08; color:#fff; margin-bottom:10px; font-size:15px;">
+                    <input type="text" id="newItemImage" placeholder="Image URL (optional)" style="width:100%; padding:12px; border-radius:10px; border:1px solid #ff7a3d; background:#0f0b08; color:#fff; margin-bottom:10px; font-size:15px;">
+                    <button onclick="addNewItem()" style="background:#1f8b4c; color:#fff; border:none; padding:12px 24px; border-radius:10px; font-weight:bold; font-size:16px; cursor:pointer;">➕ Add Item</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const SHOP_PHONE = "923375493708";
+        let cart = new Map();
+        const cartItemsContainer = document.getElementById('cartItemsContainer');
+        const cartTotalAmount = document.getElementById('cartTotalAmount');
+        const discountRow = document.getElementById('discountRow');
+        const discountAmount = document.getElementById('discountAmount');
+        const toastEl = document.getElementById('toast');
+        const toastMessage = document.getElementById('toastMessage');
+
+        let discountUnlocked = false;
+        const DISCOUNT_PERCENT = 5;
+
+        const quizAnswers = ['b', 'a', 'b'];
+        const quizSelections = [null, null, null];
+        let quizLocked = false;
+
+        function selectOption(qIndex, optValue, el) {
+            if (quizLocked) return;
+            quizSelections[qIndex] = optValue;
+            el.parentElement.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected'));
+            el.classList.add('selected');
+        }
+
+        function checkQuiz() {
+            if (quizLocked) { showToast('✅ Quiz already passed — discount active!'); return; }
+            for (let i = 0; i < 3; i++) {
+                if (quizSelections[i] === null) { showToast('❓ Please answer all 3 questions'); return; }
+            }
+            let correctCount = 0;
+            for (let i = 0; i < 3; i++) {
+                const qBlock = document.querySelector(`.quiz-question[data-q="${i}"]`);
+                qBlock.querySelectorAll('.quiz-option').forEach(opt => {
+                    opt.classList.add('disabled');
+                    const val = opt.getAttribute('data-opt');
+                    if (val === quizAnswers[i]) opt.classList.add('correct');
+                    else if (val === quizSelections[i]) opt.classList.add('wrong');
+                });
+                if (quizSelections[i] === quizAnswers[i]) correctCount++;
+            }
+            const resultEl = document.getElementById('quizResult');
+            if (correctCount === 3) {
+                quizLocked = true;
+                discountUnlocked = true;
+                resultEl.className = 'quiz-result show success';
+                resultEl.innerHTML = `<i class="fas fa-check-circle"></i>
+                    <span>Perfect! You unlocked a <strong>5% discount</strong>.
+                    <span class="discount-code-box">QUIZ5</span></span>`;
+                renderCart();
+                showToast('🎉 5% discount unlocked!');
+            } else {
+                resultEl.className = 'quiz-result show fail';
+                resultEl.innerHTML = `<i class="fas fa-times-circle"></i>
+                    <span>${correctCount}/3 correct. Try again — press Reset.</span>`;
+                showToast('❌ Not quite — try again');
+            }
+        }
+
+        function resetQuiz() {
+            if (quizLocked) { showToast('✅ Discount already unlocked!'); return; }
+            quizSelections[0] = quizSelections[1] = quizSelections[2] = null;
+            document.querySelectorAll('.quiz-question').forEach(q => {
+                q.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected', 'correct', 'wrong', 'disabled'));
+            });
+            const resultEl = document.getElementById('quizResult');
+            resultEl.className = 'quiz-result';
+            resultEl.innerHTML = '';
+            showToast('🔄 Quiz reset — try again');
+        }
+
+        let reviews = [];
+        let selectedStars = 0;
+
+        function loadReviews() {
+            try {
+                const saved = localStorage.getItem('alNajamReviews');
+                if (saved) reviews = JSON.parse(saved);
+            } catch (e) { reviews = []; }
+            renderReviews();
+        }
+
+        function saveReviews() {
+            try { localStorage.setItem('alNajamReviews', JSON.stringify(reviews)); } catch (e) {}
+        }
+
+        function showToast(message) {
+            toastMessage.textContent = message;
+            toastEl.classList.add('show');
+            setTimeout(() => { toastEl.classList.remove('show'); }, 2000);
+        }
+
+        document.querySelectorAll('#starInput i').forEach(star => {
+            star.addEventListener('mouseenter', () => highlightStars(parseInt(star.getAttribute('data-star'))));
+            star.addEventListener('mouseleave', () => highlightStars(selectedStars));
+            star.addEventListener('click', () => {
+                selectedStars = parseInt(star.getAttribute('data-star'));
+                highlightStars(selectedStars);
+            });
+        });
+
+        function highlightStars(count) {
+            document.querySelectorAll('#starInput i').forEach(s => {
+                if (parseInt(s.getAttribute('data-star')) <= count) s.classList.add('active');
+                else s.classList.remove('active');
+            });
+        }
+
+        function submitReview() {
+            const nameInput = document.getElementById('reviewName');
+            const textInput = document.getElementById('reviewText');
+            const name = nameInput.value.trim() || 'Anonymous';
+            const text = textInput.value.trim();
+            if (selectedStars === 0) { showToast('⭐ Please select a star rating'); return; }
+            if (text.length < 3) { showToast('✍️ Please write a short review'); return; }
+            reviews.unshift({
+                id: Date.now(), name, stars: selectedStars, text,
+                date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+            });
+            saveReviews();
+            renderReviews();
+            nameInput.value = '';
+            textInput.value = '';
+            selectedStars = 0;
+            highlightStars(0);
+            showToast('✅ Thank you for your review!');
+        }
+
+        function renderReviews() {
+            const listEl = document.getElementById('reviewsList');
+            const avgNumEl = document.getElementById('avgRatingNum');
+            const avgStarsEl = document.getElementById('avgStarsRow');
+            const countEl = document.getElementById('reviewCountText');
+
+            if (reviews.length === 0) {
+                listEl.innerHTML = `<div class="no-reviews">No reviews yet — be the first!</div>`;
+                avgNumEl.textContent = '0.0';
+                avgStarsEl.textContent = '☆☆☆☆☆';
+                countEl.textContent = '0 reviews';
+                return;
+            }
+            const totalStars = reviews.reduce((s, r) => s + r.stars, 0);
+            const avg = (totalStars / reviews.length).toFixed(1);
+            avgNumEl.textContent = avg;
+            const rounded = Math.round(avg * 2) / 2;
+            let starsStr = '';
+            for (let i = 1; i <= 5; i++) {
+                if (i <= Math.floor(rounded)) starsStr += '★';
+                else if (i - 0.5 === rounded) starsStr += '⯨';
+                else starsStr += '☆';
+            }
+            avgStarsEl.textContent = starsStr;
+            countEl.textContent = reviews.length + (reviews.length === 1 ? ' review' : ' reviews');
+
+            listEl.innerHTML = reviews.map(r => {
+                let stars = '';
+                for (let i = 1; i <= 5; i++) stars += i <= r.stars ? '★' : '☆';
+                return `
+                    <div class="review-card">
+                        <div class="rev-header">
+                            <div class="rev-name"><i class="fas fa-user-circle"></i> ${escapeHtml(r.name)}</div>
+                            <div class="rev-stars">${stars}</div>
+                        </div>
+                        <div class="rev-text">${escapeHtml(r.text)}</div>
+                        <div class="rev-date">${escapeHtml(r.date)}</div>
+                    </div>`;
+            }).join('');
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        }
+
+        function addToCart(productId) {
+            const card = document.querySelector(`.card[data-id="${productId}"]`);
+            if (!card) return;
+            const name = card.getAttribute('data-name');
+            const price = parseFloat(card.getAttribute('data-price'));
+            if (cart.has(productId)) {
+                const item = cart.get(productId);
+                item.quantity += 1;
+                cart.set(productId, item);
+                showToast(`+1 ${name}`);
+            } else {
+                cart.set(productId, { id: productId, name, price, quantity: 1 });
+                showToast(`${name} added`);
+            }
+            renderCart();
+        }
+
+        function changeQuantity(productId, delta) {
+            if (!cart.has(productId)) return;
+            const item = cart.get(productId);
+            const newQty = item.quantity + delta;
+            if (newQty <= 0) { cart.delete(productId); showToast(`Removed ${item.name}`); }
+            else {
+                item.quantity = newQty;
+                cart.set(productId, item);
+                showToast(delta > 0 ? `+1 ${item.name}` : `−1 ${item.name}`);
+            }
+            renderCart();
+        }
+
+        function clearCart() {
+            if (cart.size === 0) { showToast('Cart already empty'); return; }
+            cart.clear();
+            renderCart();
+            showToast('Cart cleared');
+        }
+
+        function renderCart() {
+            if (cart.size === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-basket"></i>
+                        <span>Your cart is empty</span>
+                        <span style="font-size:0.85rem;">Add some tandoori items</span>
+                    </div>`;
+                cartTotalAmount.textContent = '₨ 0';
+                discountRow.classList.remove('show');
+                return;
+            }
+            let subtotal = 0;
+            let html = '';
+            Array.from(cart.values()).sort((a, b) => a.id - b.id).forEach(item => {
+                const line = item.price * item.quantity;
+                subtotal += line;
+                html += `
+                    <div class="cart-item">
+                        <div>
+                            <div class="cart-item-name">${item.name}</div>
+                            <div class="cart-item-price">₨ ${item.price} each</div>
+                        </div>
+                        <div class="cart-item-qty">
+                            <button class="qty-btn" onclick="changeQuantity(${item.id}, -1)">−</button>
+                            <span>${item.quantity}</span>
+                            <button class="qty-btn" onclick="changeQuantity(${item.id}, 1)">+</button>
+                        </div>
+                        <div class="item-subtotal">₨ ${line}</div>
+                    </div>`;
+            });
+            cartItemsContainer.innerHTML = html;
+
+            let discount = 0;
+            if (discountUnlocked) {
+                discount = Math.round(subtotal * DISCOUNT_PERCENT / 100);
+                discountRow.classList.add('show');
+                discountAmount.textContent = `− ₨ ${discount}`;
+            } else {
+                discountRow.classList.remove('show');
+            }
+            cartTotalAmount.textContent = `₨ ${subtotal - discount}`;
+        }
+
+        function directOrderWhatsApp() {
+            if (cart.size === 0) { showToast('🛒 Add items before ordering'); return; }
+            let subtotal = 0;
+            let lines = ['*Al Najam Naan Shop — New Order*', ''];
+            Array.from(cart.values()).sort((a, b) => a.id - b.id).forEach(item => {
+                const line = item.price * item.quantity;
+                subtotal += line;
+                lines.push(`• ${item.name} × ${item.quantity} = ₨ ${line}`);
+            });
+            let discount = 0;
+            if (discountUnlocked) {
+                discount = Math.round(subtotal * DISCOUNT_PERCENT / 100);
+                lines.push('', `Subtotal: ₨ ${subtotal}`, `Quiz discount (5%): − ₨ ${discount}`);
+            }
+            const finalTotal = subtotal - discount;
+            lines.push('', `*Total: ₨ ${finalTotal}*`, '', '📍 Jehangira, Swabi', 'Please confirm my order. Thank you!');
+            window.open(`https://wa.me/${SHOP_PHONE}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank');
+            showToast('📲 Opening WhatsApp...');
+        }
+
+        function placeOrder() {
+            if (cart.size === 0) { showToast('Add items before ordering'); return; }
+            let subtotal = 0;
+            cart.forEach(i => subtotal += i.price * i.quantity);
+            const count = Array.from(cart.values()).reduce((a, i) => a + i.quantity, 0);
+            let discount = discountUnlocked ? Math.round(subtotal * DISCOUNT_PERCENT / 100) : 0;
+            const finalTotal = subtotal - discount;
+
+            // Save order to admin
+            const order = {
+                id: Date.now(),
+                items: Array.from(cart.values()).map(i => `${i.name} x${i.quantity}`).join(', '),
+                total: finalTotal,
+                date: new Date().toLocaleString('en-GB')
+            };
+            adminOrders.unshift(order);
+            localStorage.setItem('adminOrders', JSON.stringify(adminOrders));
+
+            showToast(discountUnlocked ? `🎉 Order placed with 5% off! Total ₨ ${finalTotal}` : `Order placed! Call 03375493708 to confirm.`);
+            setTimeout(() => {
+                if (cart.size > 0) showToast(`📞 Call 03375493708 · ${count} items · ₨ ${finalTotal}`);
+            }, 2200);
+        }
+
+        const bulkPrices = {
+            "Tandoori Naan": 30, "Cheese Naan": 140, "Tandoori Roti": 30,
+            "Seekh Kebab": 280, "Paneer Tikka": 290, "Paratha": 50, "Roghani Naan": 100
+        };
+
+        function updateBulkEstimate() {
+            const itemEl = document.getElementById('bulkItem');
+            const qtyEl = document.getElementById('bulkQty');
+            const estEl = document.getElementById('bulkEstimate');
+            if (!itemEl || !qtyEl || !estEl) return;
+            const item = itemEl.value;
+            const qty = parseInt(qtyEl.value) || 0;
+            const total = (bulkPrices[item] || 0) * qty;
+            estEl.textContent = `Estimated total: ₨ ${total}`;
+        }
+
+        function sendBulkOrderWhatsApp() {
+            const name = document.getElementById('bulkName').value.trim();
+            const phone = document.getElementById('bulkPhone').value.trim();
+            const item = document.getElementById('bulkItem').value;
+            const qty = parseInt(document.getElementById('bulkQty').value) || 0;
+            const type = document.getElementById('bulkType').value;
+            const date = document.getElementById('bulkDate').value.trim();
+            const notes = document.getElementById('bulkNotes').value.trim();
+            if (!name || !phone || qty < 1) { showToast('Please fill name, phone and quantity'); return; }
+            const total = (bulkPrices[item] || 0) * qty;
+            let lines = [
+                '*Al Najam Naan Shop — Bulk Order*', '',
+                `Name: ${name}`, `Phone: ${phone}`, `Item: ${item}`,
+                `Quantity: ${qty}`, `Type: ${type}`, `Estimated total: ₨ ${total}`
+            ];
+            if (date) lines.push(`Needed: ${date}`);
+            if (notes) lines.push(`Notes: ${notes}`);
+            lines.push('', '📍 Jehangira, Swabi', 'Please confirm my bulk order. Thank you!');
+            window.open(`https://wa.me/${SHOP_PHONE}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank');
+            showToast('📲 Opening WhatsApp with your bulk order...');
+        }
+
+        // ============ ADMIN PANEL LOGIC ============
+        const ADMIN_PASS = "maoon123";
+        let adminMenu = null;
+        let adminOrders = JSON.parse(localStorage.getItem('adminOrders')) || [];
+
+        function openAdmin() {
+            const pass = prompt("🔐 Admin password dalo:");
+            if (pass === ADMIN_PASS) {
+                document.getElementById('adminOverlay').style.display = 'block';
+                loadAdminMenu();
+                loadAdminOrders();
+            } else if (pass !== null) {
+                showToast("❌ Galat password!");
+            }
+        }
+
+        function closeAdmin() {
+            document.getElementById('adminOverlay').style.display = 'none';
+        }
+
+        function showTab(tab) {
+            document.getElementById('panelMenu').style.display = tab === 'menu' ? 'block' : 'none';
+            document.getElementById('panelOrders').style.display = tab === 'orders' ? 'block' : 'none';
+            document.getElementById('panelAdd').style.display = tab === 'add' ? 'block' : 'none';
+            document.getElementById('tabMenu').style.background = tab === 'menu' ? '#ff7a3d' : '#2e241e';
+            document.getElementById('tabMenu').style.color = tab === 'menu' ? '#1a0f08' : '#fff';
+            document.getElementById('tabOrders').style.background = tab === 'orders' ? '#ff7a3d' : '#2e241e';
+            document.getElementById('tabOrders').style.color = tab === 'orders' ? '#1a0f08' : '#fff';
+            document.getElementById('tabAdd').style.background = tab === 'add' ? '#ff7a3d' : '#2e241e';
+            document.getElementById('tabAdd').style.color = tab === 'add' ? '#1a0f08' : '#fff';
+        }
+
+        function loadAdminMenu() {
+            const list = document.getElementById('adminMenuList');
+            adminMenu = JSON.parse(localStorage.getItem('adminMenu')) || [];
+            if (adminMenu.length === 0) {
+                document.querySelectorAll('.card').forEach(c => {
+                    adminMenu.push({
+                        id: c.getAttribute('data-id'),
+                        name: c.getAttribute('data-name'),
+                        price: c.getAttribute('data-price'),
+                        desc: c.querySelector('.desc')?.textContent || '',
+                        img: c.querySelector('.card-image img')?.src || ''
+                    });
+                });
+                localStorage.setItem('adminMenu', JSON.stringify(adminMenu));
+            }
+            list.innerHTML = adminMenu.map(item => `
+                <div class="admin-item">
+                    <div>
+                        <strong>${item.name}</strong> — ₨ ${item.price}
+                        <div style="font-size:13px; color:#c9b6a5;">${item.desc}</div>
+                    </div>
+                    <div>
+                        <button class="admin-edit-btn" onclick="editAdminItem('${item.id}')">✏️ Edit</button>
+                        <button class="admin-btn" onclick="deleteAdminItem('${item.id}')">🗑 Delete</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function deleteAdminItem(id) {
+            if (!confirm('Pakka delete karna hai?')) return;
+            adminMenu = adminMenu.filter(x => x.id !== id);
+            localStorage.setItem('adminMenu', JSON.stringify(adminMenu));
+            loadAdminMenu();
+            showToast('✅ Item deleted');
+        }
+
+        function editAdminItem(id) {
+            const item = adminMenu.find(x => x.id === id);
+            if (!item) return;
+            const newName = prompt('Naya naam:', item.name);
+            if (newName === null) return;
+            const newPrice = prompt('Nayi price:', item.price);
+            if (newPrice === null) return;
+            item.name = newName;
+            item.price = newPrice;
+            localStorage.setItem('adminMenu', JSON.stringify(adminMenu));
+            loadAdminMenu();
+            showToast('✅ Item updated');
+        }
+
+        function addNewItem() {
+            const name = document.getElementById('newItemName').value.trim();
+            const price = document.getElementById('newItemPrice').value.trim();
+            const desc = document.getElementById('newItemDesc').value.trim();
+            const img = document.getElementById('newItemImage').value.trim() || 'https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=600&q=80';
+            if (!name || !price) { showToast('❌ Naam aur price daalo'); return; }
+            if (!adminMenu) loadAdminMenu();
+            const newId = String(Date.now());
+            adminMenu.push({ id: newId, name, price, desc, img });
+            localStorage.setItem('adminMenu', JSON.stringify(adminMenu));
+            loadAdminMenu();
+            document.getElementById('newItemName').value = '';
+            document.getElementById('newItemPrice').value = '';
+            document.getElementById('newItemDesc').value = '';
+            document.getElementById('newItemImage').value = '';
+            showToast('✅ Item added! (Refresh page to see)');
+        }
+
+        function loadAdminOrders() {
+            const list = document.getElementById('adminOrdersList');
+            if (adminOrders.length === 0) {
+                list.innerHTML = '<div style="color:#c9b6a5; padding:20px; text-align:center;">📭 Abhi koi order nahi aaya.</div>';
+                return;
+            }
+            list.innerHTML = adminOrders.map((o, i) => `
+                <div class="admin-item">
+                    <div>
+                        <strong>Order #${o.id}</strong> — ₨ ${o.total}
+                        <div style="font-size:13px; color:#c9b6a5;">${o.items} | ${o.date}</div>
+                    </div>
+                    <button class="admin-btn" onclick="deleteOrder(${i})">🗑</button>
+                </div>
+            `).join('');
+        }
+
+        function deleteOrder(idx) {
+            adminOrders.splice(idx, 1);
+            localStorage.setItem('adminOrders', JSON.stringify(adminOrders));
+            loadAdminOrders();
+        }
+
+        // Secret trigger: header pe 3 baar tap
+        let clickCount = 0, clickTimer = null;
+        document.getElementById('adminTrigger').addEventListener('click', () => {
+            clickCount++;
+            clearTimeout(clickTimer);
+            clickTimer = setTimeout(() => { clickCount = 0; }, 1500);
+            if (clickCount === 3) { clickCount = 0; openAdmin(); }
+        });
+
+        // 3D tilt effect
+        if (window.matchMedia('(hover: hover)').matches) {
+            document.querySelectorAll('.card').forEach(card => {
+                card.addEventListener('mousemove', e => {
+                    const rect = card.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width - 0.5;
+                    const y = (e.clientY - rect.top) / rect.height - 0.5;
+                    card.style.transform = `translateY(-10px) rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 8).toFixed(2)}deg)`;
+                });
+                card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+            });
+        }
+
+        window.onload = () => {
+            renderCart();
+            loadReviews();
+            updateBulkEstimate();
+        };
+    </script>
+</body>
+  </html>
